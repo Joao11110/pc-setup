@@ -1,0 +1,12 @@
+distrobox
+docker
+fastfetch
+flatpak
+git
+helium-browser-bin
+ollama
+podman
+ptyxis
+python
+python-pip
+topgrade-bin

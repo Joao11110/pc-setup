@@ -1,0 +1,560 @@
+[
+  {
+    "name" : "Concat",
+    "application_id" : "app.concat.editor",
+    "version" : "0.2.13",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flatpark",
+    "installation" : "user"
+  },
+  {
+    "name" : "Dialect",
+    "application_id" : "app.drey.Dialect",
+    "version" : "2.6.1",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Zen",
+    "application_id" : "app.zen_browser.zen",
+    "version" : "1.25b",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Readest",
+    "application_id" : "com.bilingify.readest",
+    "version" : "0.12.26",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Pinta",
+    "application_id" : "com.github.PintaProject.Pinta",
+    "version" : "3.1.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "PDF Arranger",
+    "application_id" : "com.github.jeromerobert.pdfarranger",
+    "version" : "1.14.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Czkawka",
+    "application_id" : "com.github.qarmin.czkawka",
+    "version" : "10.0.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Flatseal",
+    "application_id" : "com.github.tchx84.Flatseal",
+    "version" : "2.4.1",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Video Downloader",
+    "application_id" : "com.github.unrud.VideoDownloader",
+    "version" : "0.12.31",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Alpaca",
+    "application_id" : "com.jeffser.Alpaca",
+    "version" : "9.2.5",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Extension Manager",
+    "application_id" : "com.mattjakeman.ExtensionManager",
+    "version" : "0.7.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Handy",
+    "application_id" : "com.pais.handy",
+    "version" : "0.10.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flatpark",
+    "installation" : "user"
+  },
+  {
+    "name" : "Multiplex",
+    "application_id" : "com.pojtinger.felicitas.Multiplex",
+    "version" : "0.1.13",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Blanket",
+    "application_id" : "com.rafaelmardojai.Blanket",
+    "version" : "0.8.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "DistroShelf",
+    "application_id" : "com.ranfdev.DistroShelf",
+    "version" : "1.5.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Bottles",
+    "application_id" : "com.usebottles.bottles",
+    "version" : "67.7",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Steam",
+    "application_id" : "com.valvesoftware.Steam",
+    "version" : "1.0.0.87",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "BingWallE",
+    "application_id" : "de.gruetze_software.BingWallE",
+    "version" : "1.6.4",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Shortwave",
+    "application_id" : "de.haeckerfelix.Shortwave",
+    "version" : "5.1.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Zed",
+    "application_id" : "dev.zed.Zed",
+    "version" : "v1.30.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Element",
+    "application_id" : "im.riot.Riot",
+    "version" : "1.12.36",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "FreeTube",
+    "application_id" : "io.freetubeapp.FreeTube",
+    "version" : "v0.26.0-beta",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "WSelector",
+    "application_id" : "io.github.Cookiiieee.WSelector",
+    "version" : "0.2.1",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Mousam",
+    "application_id" : "io.github.amit9838.mousam",
+    "version" : "3.1.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Bazaar",
+    "application_id" : "io.github.kolunmi.Bazaar",
+    "version" : "0.10.1",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Wallrus",
+    "application_id" : "io.github.megakode.Wallrus",
+    "version" : "1.2.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Wardrobe",
+    "application_id" : "io.github.swordpuffin.wardrobe",
+    "version" : "1.1.5",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Morse",
+    "application_id" : "io.github.teacond.Morse",
+    "version" : "1.5.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Flood It",
+    "application_id" : "io.github.tfuxu.floodit",
+    "version" : "3.0.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Memerist",
+    "application_id" : "io.github.vani_tty1.memerist",
+    "version" : "2.6.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Switcheroo",
+    "application_id" : "io.gitlab.adhami3310.Converter",
+    "version" : "2.6.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Impression",
+    "application_id" : "io.gitlab.adhami3310.Impression",
+    "version" : "3.8.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Upscaler",
+    "application_id" : "io.gitlab.theevilskeleton.Upscaler",
+    "version" : "1.6.5",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Mission Center",
+    "application_id" : "io.missioncenter.MissionCenter",
+    "version" : "1.2.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Gear Lever",
+    "application_id" : "it.mijorus.gearlever",
+    "version" : "4.6.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Syncthing GTK",
+    "application_id" : "me.kozec.syncthingtk",
+    "version" : "v0.9.4.5",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Convey",
+    "application_id" : "net.donnybeelo.Convey",
+    "version" : "51.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Lutris",
+    "application_id" : "net.lutris.Lutris",
+    "version" : "0.5.23",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Mullvad Browser",
+    "application_id" : "net.mullvad.MullvadBrowser",
+    "version" : "16.0.3",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "DuckStation",
+    "application_id" : "org.duckstation.DuckStation",
+    "version" : "v0.1-12640",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Boxes",
+    "application_id" : "org.gnome.Boxes",
+    "version" : "50.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Characters",
+    "application_id" : "org.gnome.Characters",
+    "version" : "51.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Image Viewer",
+    "application_id" : "org.gnome.Loupe",
+    "version" : "51.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Document Viewer",
+    "application_id" : "org.gnome.Papers",
+    "version" : "51.1",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Camera",
+    "application_id" : "org.gnome.Snapshot",
+    "version" : "51.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Sound Recorder",
+    "application_id" : "org.gnome.SoundRecorder",
+    "version" : "42.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Secrets",
+    "application_id" : "org.gnome.World.Secrets",
+    "version" : "14.1",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Icon Library",
+    "application_id" : "org.gnome.design.IconLibrary",
+    "version" : "0.0.23",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Kate",
+    "application_id" : "org.kde.kate",
+    "version" : "26.08.3",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "KCalc",
+    "application_id" : "org.kde.kcalc",
+    "version" : "26.08.3",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Krita",
+    "application_id" : "org.kde.krita",
+    "version" : "5.3.5",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Qrca",
+    "application_id" : "org.kde.qrca",
+    "version" : "26.08.3",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Ladybird",
+    "application_id" : "org.ladybird.Ladybird",
+    "version" : "2026.48.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "ladybird",
+    "installation" : "user"
+  },
+  {
+    "name" : "LibreOffice",
+    "application_id" : "org.libreoffice.LibreOffice",
+    "version" : "26.8.3.1",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "LocalSend",
+    "application_id" : "org.localsend.localsend_app",
+    "version" : "1.18.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Thunderbird",
+    "application_id" : "org.mozilla.thunderbird",
+    "version" : "161.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "qBittorrent",
+    "application_id" : "org.qbittorrent.qBittorrent",
+    "version" : "5.3.1",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Tor Browser Launcher",
+    "application_id" : "org.torproject.torbrowser-launcher",
+    "version" : "0.3.9",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "VLC",
+    "application_id" : "org.videolan.VLC",
+    "version" : "3.0.24",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "waywallen",
+    "application_id" : "org.waywallen.waywallen",
+    "version" : "0.6.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Refine",
+    "application_id" : "page.tesk.Refine",
+    "version" : "0.9.0",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  },
+  {
+    "name" : "Bobby",
+    "application_id" : "studio.planetpeanut.Bobby",
+    "version" : "51.0.2",
+    "branch" : "stable",
+    "arch" : "x86_64",
+    "origin" : "flathub",
+    "installation" : "system"
+  }
+]
